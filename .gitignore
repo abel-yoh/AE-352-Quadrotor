@@ -1,0 +1,47 @@
+# VS Code / Windows caches and logs
+.vscode/
+.vscode/*.log
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# General logs
+*.log
+
+# Windows files
+desktop.ini
+Thumbs.db
+
+# Python caches (if we use Python tools later)
+__pycache__/
+*.pyc
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+validation_run.ipynb
+
+# Local environment
+.env
+
+# Local reference documents
+references/
+References/
+
+# Local AI development tools
+.codex/
+AGENTS.md
+IMPLEMENTATION_PLAN.md
+PROMPTS.md
